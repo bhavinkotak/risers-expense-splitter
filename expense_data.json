@@ -1,0 +1,230 @@
+{
+  "generatedAt": "2026-01-27T20:18:59.251Z",
+  "tournaments": {
+    "DCL Summer Tournament 2025": {
+      "dateRange": {
+        "start": "2025-05-04",
+        "end": "2025-07-27"
+      },
+      "totalMatches": 8,
+      "eligibleCount": 19,
+      "eligiblePlayers": [
+        {
+          "name": "Amit Kumar",
+          "games": 5
+        },
+        {
+          "name": "Amit Suryawanshi",
+          "games": 4
+        },
+        {
+          "name": "Bhavesh Dave",
+          "games": 8
+        },
+        {
+          "name": "Bhavesh Vyas",
+          "games": 4
+        },
+        {
+          "name": "Bhavin Kotak",
+          "games": 6
+        },
+        {
+          "name": "Bhushan Chirmade",
+          "games": 2
+        },
+        {
+          "name": "Hitesh Behra",
+          "games": 2
+        },
+        {
+          "name": "Jai Kishan Rao",
+          "games": 3
+        },
+        {
+          "name": "Nanjangud Sreekanta Prasad",
+          "games": 5
+        },
+        {
+          "name": "Nilesh Pawar",
+          "games": 3
+        },
+        {
+          "name": "Pankaj Gaur",
+          "games": 5
+        },
+        {
+          "name": "Prabir Kumar Sabat",
+          "games": 5
+        },
+        {
+          "name": "Praveen Gaikwad",
+          "games": 4
+        },
+        {
+          "name": "Rahul Patel",
+          "games": 4
+        },
+        {
+          "name": "Rohit Gupta",
+          "games": 3
+        },
+        {
+          "name": "Sayantan Bandyopadhyay",
+          "games": 2
+        },
+        {
+          "name": "Vijay Seth",
+          "games": 3
+        },
+        {
+          "name": "Vineet Vig",
+          "games": 6
+        },
+        {
+          "name": "Vinod Kurup",
+          "games": 6
+        }
+      ],
+      "sharePerPlayer": "5.26%"
+    },
+    "DCL Fall Tournament 2025": {
+      "dateRange": {
+        "start": "2025-08-03",
+        "end": "2025-10-05"
+      },
+      "totalMatches": 8,
+      "eligibleCount": 20,
+      "eligiblePlayers": [
+        {
+          "name": "Amit Kumar",
+          "games": 5
+        },
+        {
+          "name": "Amit Suryawanshi",
+          "games": 3
+        },
+        {
+          "name": "Bhavesh Dave",
+          "games": 7
+        },
+        {
+          "name": "Bhavesh Vyas",
+          "games": 5
+        },
+        {
+          "name": "Bhavin Kotak",
+          "games": 5
+        },
+        {
+          "name": "Bhushan Chirmade",
+          "games": 4
+        },
+        {
+          "name": "Hitesh Behra",
+          "games": 2
+        },
+        {
+          "name": "Hrishikesh Gokhale",
+          "games": 4
+        },
+        {
+          "name": "Jai Kishan Rao",
+          "games": 3
+        },
+        {
+          "name": "Mit Pujara",
+          "games": 2
+        },
+        {
+          "name": "Nanjangud Sreekanta Prasad",
+          "games": 3
+        },
+        {
+          "name": "Nilesh Pawar",
+          "games": 4
+        },
+        {
+          "name": "Pankaj Gaur",
+          "games": 4
+        },
+        {
+          "name": "Prabir Kumar Sabat",
+          "games": 6
+        },
+        {
+          "name": "Praveen Gaikwad",
+          "games": 2
+        },
+        {
+          "name": "Rahul Patel",
+          "games": 6
+        },
+        {
+          "name": "Rohit Gupta",
+          "games": 2
+        },
+        {
+          "name": "Vijay Seth",
+          "games": 3
+        },
+        {
+          "name": "Vineet Vig",
+          "games": 3
+        },
+        {
+          "name": "Vinod Kurup",
+          "games": 3
+        }
+      ],
+      "sharePerPlayer": "5.00%"
+    },
+    "DCL Spring Tournament 2026": {
+      "dateRange": {
+        "start": "2025-11-09",
+        "end": "2025-12-13"
+      },
+      "totalMatches": 4,
+      "eligibleCount": 9,
+      "eligiblePlayers": [
+        {
+          "name": "Amit Kumar",
+          "games": 3
+        },
+        {
+          "name": "Amit Suryawanshi",
+          "games": 2
+        },
+        {
+          "name": "Bhavesh Dave",
+          "games": 3
+        },
+        {
+          "name": "Bhavin Kotak",
+          "games": 4
+        },
+        {
+          "name": "Nilesh Pawar",
+          "games": 3
+        },
+        {
+          "name": "Rahul Patel",
+          "games": 3
+        },
+        {
+          "name": "Vijay Seth",
+          "games": 4
+        },
+        {
+          "name": "Vineet Vig",
+          "games": 3
+        },
+        {
+          "name": "Vinod Kurup",
+          "games": 2
+        }
+      ],
+      "sharePerPlayer": "11.11%"
+    }
+  }
+}

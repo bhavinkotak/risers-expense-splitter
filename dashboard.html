@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Match Participation Tracker - Risers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .header h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-card h3 {
+            color: #667eea;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .stat-card p {
+            color: #999;
+            font-size: 12px;
+        }
+
+        .controls {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .view-toggle {
+            display: flex;
+            gap: 8px;
+        }
+
+        .view-toggle button {
+            padding: 8px 12px;
+            font-size: 12px;
+        }
+
+        .view-toggle button.active {
+            background: #667eea;
+        }
+
+        .view-toggle button:not(.active) {
+            background: #ddd;
+            color: #333;
+        }
+
+        .grid-container {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow-x: auto;
+        }
+
+        .participation-grid {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .grid-row {
+            display: table-row;
+        }
+
+        .grid-cell {
+            display: table-cell;
+            padding: 12px;
+            border: 1px solid #eee;
+            text-align: center;
+            font-size: 13px;
+            min-width: 80px;
+        }
+
+        .grid-cell.player-name {
+            text-align: left;
+            font-weight: 500;
+            background: #f8f9fa;
+            position: sticky;
+            left: 0;
+            z-index: 10;
+            min-width: 150px;
+        }
+
+        .grid-row.header .grid-cell {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+            padding: 15px 12px;
+        }
+
+        .grid-row.header .grid-cell.player-name {
+            background: #667eea;
+        }
+
+        .grid-cell.participated-x {
+            background: #d4edda;
+            color: #155724;
+            font-weight: 600;
+        }
+
+        .grid-cell.batted {
+            background: #cfe2ff;
+            color: #084298;
+        }
+
+        .grid-cell.dnb {
+            background: #fff3cd;
+            color: #664d03;
+        }
+
+        .grid-cell.empty {
+            background: #f8f9fa;
+            color: #ccc;
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+
+        .no-data {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #667eea;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .export-section {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .export-btn {
+            background: #28a745;
+            margin: 0 5px;
+        }
+
+        .export-btn:hover {
+            background: #218838;
+        }
+
+        .match-details {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .match-details h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .match-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .match-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .match-card h4 {
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .match-card p {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .grid-cell {
+                padding: 8px;
+                min-width: 50px;
+                font-size: 11px;
+            }
+
+            .grid-cell.player-name {
+                min-width: 100px;
+            }
+        }
+
+        .filter-section {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .filter-group label {
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .filter-group select,
+        .filter-group input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        .filter-group select:focus,
+        .filter-group input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🏏 Risers - Match Participation Tracker</h1>
+            <p>Dallas Cricket Organization Team #88</p>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="totalPlayers">0</h3>
+                    <p>Total Players</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="totalMatches">0</h3>
+                    <p>Total Matches</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="lastUpdate">-</h3>
+                    <p>Last Updated</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <div class="filter-section">
+                <div class="search-box">
+                    <input type="text" id="playerSearch" placeholder="🔍 Search player...">
+                </div>
+                <div class="filter-group">
+                    <label>Filter by Match</label>
+                    <select id="matchFilter">
+                        <option value="">All Matches</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <button onclick="exportToCSV()">📥 Export CSV</button>
+                <button onclick="refreshData()">🔄 Refresh</button>
+            </div>
+        </div>
+
+        <!-- Match Details View -->
+        <div class="match-details" id="matchDetailsView" style="display: none;">
+            <h3>📅 Match Details</h3>
+            <div class="match-cards" id="matchCards"></div>
+        </div>
+
+        <!-- Participation Grid -->
+        <div class="grid-container">
+            <div id="gridContent" class="participation-grid">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    Loading participation data...
+                </div>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="grid-container" style="margin-top: 20px;">
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #d4edda;"></div>
+                    <span>Participated (X)</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #cfe2ff;"></div>
+                    <span>Batted</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #fff3cd;"></div>
+                    <span>Did Not Bat (DNB)</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #f8f9fa;"></div>
+                    <span>Not Selected</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let matchData = null;
+        let filteredData = null;
+
+        // Load data from match_data.json
+        async function loadData() {
+            try {
+                const response = await fetch('match_data.json');
+                if (!response.ok) throw new Error('Data file not found');
+                matchData = await response.json();
+                filteredData = JSON.parse(JSON.stringify(matchData));
+                
+                updateStats();
+                populateFilters();
+                renderGrid();
+            } catch (error) {
+                document.getElementById('gridContent').innerHTML = `
+                    <div class="no-data">
+                        ⚠️ Could not load data. Please run the scraper first:<br>
+                        <code style="background: #f0f0f0; padding: 10px; display: inline-block; margin-top: 10px; border-radius: 4px;">
+                            npm install puppeteer<br>node scraper.js
+                        </code>
+                    </div>
+                `;
+                console.error('Error loading data:', error);
+            }
+        }
+
+        // Update statistics
+        function updateStats() {
+            document.getElementById('totalPlayers').textContent = matchData.summary?.uniquePlayers || matchData.players?.length || 0;
+            document.getElementById('totalMatches').textContent = matchData.summary?.playedMatches || matchData.matches?.length || 0;
+            const date = new Date(matchData.scrapedAt);
+            document.getElementById('lastUpdate').textContent = date.toLocaleDateString();
+        }
+
+        // Populate filter dropdowns
+        function populateFilters() {
+            const matchFilter = document.getElementById('matchFilter');
+            matchData.matches.forEach(match => {
+                if (match.status === 'played') {
+                    const option = document.createElement('option');
+                    option.value = match.matchId;
+                    const opponent = match.team1Name?.includes('Risers') ? match.team2Name : match.team1Name;
+                    option.textContent = `${match.date} vs ${opponent}`;
+                    matchFilter.appendChild(option);
+                }
+            });
+        }
+
+        // Render participation grid
+        function renderGrid() {
+            const gridContent = document.getElementById('gridContent');
+            
+            // Filter to only played matches
+            const playedMatches = filteredData.matches.filter(m => m.status === 'played');
+            
+            // Create header row
+            let html = '<div class="grid-row header">';
+            html += '<div class="grid-cell player-name">Player</div>';
+            
+            playedMatches.forEach(match => {
+                const opponent = match.team1Name?.includes('Risers') ? match.team2Name : match.team1Name;
+                html += `<div class="grid-cell" title="${opponent} - ${match.date}">
+                    <small>${match.date}</small><br>
+                    <strong>${opponent?.substring(0,10) || 'Unknown'}...</strong>
+                </div>`;
+            });
+            
+            html += '</div>';
+
+            // Create player rows
+            filteredData.players.forEach(player => {
+                html += '<div class="grid-row">';
+                html += `<div class="grid-cell player-name">${player}</div>`;
+                
+                playedMatches.forEach(match => {
+                    const participation = matchData.participationGrid?.[player]?.[match.matchId] || {};
+                    let cellClass = 'grid-cell empty';
+                    let cellContent = '-';
+                    
+                    if (participation.participated === 'X') {
+                        if (participation.batted === 'Batted') {
+                            cellClass = 'grid-cell batted';
+                            cellContent = 'B';
+                        } else if (participation.batted === 'DNB') {
+                            cellClass = 'grid-cell dnb';
+                            cellContent = 'DNB';
+                        } else {
+                            cellClass = 'grid-cell participated-x';
+                            cellContent = 'X';
+                        }
+                    }
+                    
+                    const opponent = match.team1Name?.includes('Risers') ? match.team2Name : match.team1Name;
+                    html += `<div class="${cellClass}" title="${opponent || 'Match'}">${cellContent}</div>`;
+                });
+                
+                html += '</div>';
+            });
+
+            gridContent.innerHTML = html;
+        }
+
+        // Search players
+        document.getElementById('playerSearch').addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            filteredData.players = matchData.players.filter(player =>
+                player.toLowerCase().includes(searchTerm)
+            );
+            renderGrid();
+        });
+
+        // Filter by match
+        document.getElementById('matchFilter').addEventListener('change', (e) => {
+            const matchId = e.target.value;
+            if (matchId) {
+                filteredData.matches = matchData.matches.filter(m => m.matchId === matchId);
+            } else {
+                filteredData.matches = matchData.matches;
+            }
+            renderGrid();
+        });
+
+        // Export to CSV
+        function exportToCSV() {
+            let csv = 'Player,' + filteredData.matches.map(m => `${m.opposition} (${m.date})`).join(',') + '\n';
+            
+            filteredData.players.forEach(player => {
+                const row = [player];
+                filteredData.matches.forEach(match => {
+                    const participation = matchData.participationGrid[player][match.matchId];
+                    if (participation.participated === 'X') {
+                        row.push(participation.batted ? 'Batted' : (participation.didNotBat ? 'DNB' : 'X'));
+                    } else {
+                        row.push('');
+                    }
+                });
+                csv += row.join(',') + '\n';
+            });
+
+            const blob = new Blob([csv], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'risers-participation.csv';
+            a.click();
+        }
+
+        // Refresh data
+        function refreshData() {
+            loadData();
+        }
+
+        // Initialize
+        loadData();
+    </script>
+</body>
+</html>

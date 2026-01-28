@@ -1,0 +1,14 @@
+{
+  "name": "risers-cricket",
+  "version": "1.0.0",
+  "description": "Cricket match participation tracker for Risers team using Dallas Cricket API",
+  "main": "api_scraper.js",
+  "scripts": {
+    "scrape": "node api_scraper.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": ["cricket", "dallas-cricket", "risers"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

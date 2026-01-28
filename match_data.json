@@ -1,0 +1,3353 @@
+{
+  "team": "Risers",
+  "teamId": 88,
+  "scrapedAt": "2026-01-27T20:09:05.727Z",
+  "summary": {
+    "totalMatches": 25,
+    "playedMatches": 20,
+    "rainedOutMatches": 4,
+    "noDataMatches": 1,
+    "uniquePlayers": 24
+  },
+  "players": [
+    "Amit Kumar",
+    "Amit Suryawanshi",
+    "Bhavesh Dave",
+    "Bhavesh Vyas",
+    "Bhavin Kotak",
+    "Bhushan Chirmade",
+    "Hitesh Behra",
+    "Hrishikesh Gokhale",
+    "Jagadish Damodaran",
+    "Jai Kishan Rao",
+    "Karthikeyan Sekar",
+    "Mit Pujara",
+    "Nanjangud Sreekanta Prasad",
+    "Nilesh Pawar",
+    "Pankaj Gaur",
+    "Prabir Kumar Sabat",
+    "Praveen Gaikwad",
+    "Rahul Patel",
+    "Rohit Gupta",
+    "Sayantan Bandyopadhyay",
+    "Vijay Seth",
+    "Vineet Vig",
+    "Vinod Kurup",
+    "Viraj Hawaldar"
+  ],
+  "matches": [
+    {
+      "matchId": 2622,
+      "date": "2025-04-05",
+      "team1Name": "Lycans",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2025",
+      "venue": "Stallions CG1",
+      "isMatchEnded": true,
+      "status": "rained_out",
+      "batters": [],
+      "didNotBat": [],
+      "allPlayers": []
+    },
+    {
+      "matchId": 2719,
+      "date": "2025-04-20",
+      "team1Name": "Risers",
+      "team2Name": "Westridge Warriors",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Lonestar Cricket Ground",
+      "isMatchEnded": true,
+      "status": "rained_out",
+      "batters": [],
+      "didNotBat": [],
+      "allPlayers": []
+    },
+    {
+      "matchId": 2812,
+      "date": "2025-05-04",
+      "team1Name": "Mighty Warriors",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Denton Cricket Ground 2",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Rohit Gupta",
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Bhavesh Dave"
+      ],
+      "didNotBat": [
+        "Jai Kishan Rao",
+        "Nanjangud Sreekanta Prasad",
+        "Bhavin Kotak",
+        "Hitesh Behra",
+        "Vineet Vig"
+      ],
+      "allPlayers": [
+        "Rohit Gupta",
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Bhavesh Dave",
+        "Jai Kishan Rao",
+        "Nanjangud Sreekanta Prasad",
+        "Bhavin Kotak",
+        "Hitesh Behra",
+        "Vineet Vig"
+      ],
+      "didNotBatIds": [
+        1209,
+        1634,
+        1199,
+        3108
+      ]
+    },
+    {
+      "matchId": 2978,
+      "date": "2025-05-31",
+      "team1Name": "VR Warriors",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Frisco Independence",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Bhavesh Vyas",
+        "Praveen Gaikwad",
+        "Vinod Kurup",
+        "Bhavin Kotak",
+        "Amit Kumar",
+        "Vineet Vig"
+      ],
+      "didNotBat": [
+        "Karthikeyan Sekar",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Pankaj Gaur",
+        "Nanjangud Sreekanta Prasad"
+      ],
+      "allPlayers": [
+        "Bhavesh Vyas",
+        "Praveen Gaikwad",
+        "Vinod Kurup",
+        "Bhavin Kotak",
+        "Amit Kumar",
+        "Vineet Vig",
+        "Karthikeyan Sekar",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Pankaj Gaur",
+        "Nanjangud Sreekanta Prasad"
+      ],
+      "didNotBatIds": [
+        1129,
+        3790,
+        2481
+      ]
+    },
+    {
+      "matchId": 3051,
+      "date": "2025-06-07",
+      "team1Name": "Daring Bering",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Praveen Gaikwad",
+        "Prabir Kumar Sabat",
+        "Sayantan Bandyopadhyay",
+        "Viraj Hawaldar",
+        "Bhavin Kotak",
+        "Amit Kumar",
+        "Vijay Seth",
+        "Vineet Vig",
+        "Bhavesh Dave",
+        "Nanjangud Sreekanta Prasad",
+        "Hitesh Behra"
+      ],
+      "didNotBat": [],
+      "allPlayers": [
+        "Praveen Gaikwad",
+        "Prabir Kumar Sabat",
+        "Sayantan Bandyopadhyay",
+        "Viraj Hawaldar",
+        "Bhavin Kotak",
+        "Amit Kumar",
+        "Vijay Seth",
+        "Vineet Vig",
+        "Bhavesh Dave",
+        "Nanjangud Sreekanta Prasad",
+        "Hitesh Behra"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 3139,
+      "date": "2025-06-21",
+      "team1Name": "Frisco Knights",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "DFW Cricket Ground New",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Rohit Gupta",
+        "Bhavesh Dave",
+        "Vinod Kurup"
+      ],
+      "didNotBat": [
+        "Prabir Kumar Sabat",
+        "Jai Kishan Rao",
+        "Pankaj Gaur",
+        "Vineet Vig",
+        "Bhavin Kotak"
+      ],
+      "allPlayers": [
+        "Rohit Gupta",
+        "Bhavesh Dave",
+        "Vinod Kurup",
+        "Prabir Kumar Sabat",
+        "Jai Kishan Rao",
+        "Pankaj Gaur",
+        "Vineet Vig",
+        "Bhavin Kotak"
+      ],
+      "didNotBatIds": [
+        1209,
+        1000,
+        1302,
+        1199,
+        2481,
+        5345
+      ]
+    },
+    {
+      "matchId": 3194,
+      "date": "2025-06-28",
+      "team1Name": "Scoring Willows",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Spirit Park",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Suryawanshi",
+        "Nilesh Pawar",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rahul Patel",
+        "Sayantan Bandyopadhyay",
+        "Nanjangud Sreekanta Prasad"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Pankaj Gaur",
+        "Vineet Vig"
+      ],
+      "allPlayers": [
+        "Amit Suryawanshi",
+        "Nilesh Pawar",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rahul Patel",
+        "Sayantan Bandyopadhyay",
+        "Nanjangud Sreekanta Prasad",
+        "Bhavesh Dave",
+        "Pankaj Gaur",
+        "Vineet Vig"
+      ],
+      "didNotBatIds": [
+        1209,
+        1302
+      ]
+    },
+    {
+      "matchId": 3250,
+      "date": "2025-07-12",
+      "team1Name": "Desi Cowboyz",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Praveen Gaikwad",
+        "Nilesh Pawar",
+        "Bhavesh Vyas",
+        "Vinod Kurup",
+        "Bhushan Chirmade",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Nanjangud Sreekanta Prasad"
+      ],
+      "didNotBat": [
+        "Pankaj Gaur",
+        "Bhavesh Dave"
+      ],
+      "allPlayers": [
+        "Praveen Gaikwad",
+        "Nilesh Pawar",
+        "Bhavesh Vyas",
+        "Vinod Kurup",
+        "Bhushan Chirmade",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Nanjangud Sreekanta Prasad",
+        "Pankaj Gaur",
+        "Bhavesh Dave"
+      ],
+      "didNotBatIds": [
+        1302
+      ]
+    },
+    {
+      "matchId": 3339,
+      "date": "2025-07-19",
+      "team1Name": "Nepal Dallas Cricket Club",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Russell Creek G5 S or T",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Amit Suryawanshi",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rohit Gupta",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Bhavesh Dave",
+        "Vineet Vig",
+        "Nilesh Pawar"
+      ],
+      "didNotBat": [
+        "Prabir Kumar Sabat"
+      ],
+      "allPlayers": [
+        "Amit Kumar",
+        "Amit Suryawanshi",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rohit Gupta",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Bhavesh Dave",
+        "Vineet Vig",
+        "Nilesh Pawar",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 3438,
+      "date": "2025-07-27",
+      "team1Name": "Dallas Spartans",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Summer Tournament 2025",
+      "venue": "Russell Creek G7 I",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Vinod Kurup",
+        "Jai Kishan Rao",
+        "Praveen Gaikwad",
+        "Bhushan Chirmade",
+        "Rahul Patel",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBat": [
+        "Pankaj Gaur"
+      ],
+      "allPlayers": [
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Vinod Kurup",
+        "Jai Kishan Rao",
+        "Praveen Gaikwad",
+        "Bhushan Chirmade",
+        "Rahul Patel",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Pankaj Gaur"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 3524,
+      "date": "2025-08-03",
+      "team1Name": "Daring Bering",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Denton Cricket Ground 2",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Bhavesh Vyas",
+        "Praveen Gaikwad",
+        "Vinod Kurup",
+        "Amit Kumar",
+        "Bhavesh Dave",
+        "Nanjangud Sreekanta Prasad",
+        "Rahul Patel"
+      ],
+      "didNotBat": [
+        "Bhushan Chirmade",
+        "Pankaj Gaur",
+        "Prabir Kumar Sabat"
+      ],
+      "allPlayers": [
+        "Bhavesh Vyas",
+        "Praveen Gaikwad",
+        "Vinod Kurup",
+        "Amit Kumar",
+        "Bhavesh Dave",
+        "Nanjangud Sreekanta Prasad",
+        "Rahul Patel",
+        "Bhushan Chirmade",
+        "Pankaj Gaur",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBatIds": [
+        1302,
+        2481
+      ]
+    },
+    {
+      "matchId": 3551,
+      "date": "2025-08-09",
+      "team1Name": "Dallas Spartans",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Stallions CG1",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Suryawanshi",
+        "Jai Kishan Rao",
+        "Bhavin Kotak",
+        "Bhushan Chirmade",
+        "Bhavesh Vyas",
+        "Bhavesh Dave"
+      ],
+      "didNotBat": [
+        "Prabir Kumar Sabat",
+        "Rahul Patel"
+      ],
+      "allPlayers": [
+        "Amit Suryawanshi",
+        "Jai Kishan Rao",
+        "Bhavin Kotak",
+        "Bhushan Chirmade",
+        "Bhavesh Vyas",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Rahul Patel"
+      ],
+      "didNotBatIds": [
+        2481,
+        3108,
+        4940
+      ]
+    },
+    {
+      "matchId": 3607,
+      "date": "2025-08-16",
+      "team1Name": "The Game Changers",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Praveen Gaikwad",
+        "Nanjangud Sreekanta Prasad",
+        "Vinod Kurup",
+        "Bhavin Kotak",
+        "Amit Suryawanshi",
+        "Vijay Seth",
+        "Bhavesh Dave",
+        "Hrishikesh Gokhale",
+        "Hitesh Behra",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBat": [
+        "Pankaj Gaur"
+      ],
+      "allPlayers": [
+        "Praveen Gaikwad",
+        "Nanjangud Sreekanta Prasad",
+        "Vinod Kurup",
+        "Bhavin Kotak",
+        "Amit Suryawanshi",
+        "Vijay Seth",
+        "Bhavesh Dave",
+        "Hrishikesh Gokhale",
+        "Hitesh Behra",
+        "Prabir Kumar Sabat",
+        "Pankaj Gaur"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 3652,
+      "date": "2025-08-23",
+      "team1Name": "Nepal Dallas Cricket Club",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Russell Creek G5 S or T",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Mit Pujara",
+        "Vijay Seth",
+        "Vinod Kurup",
+        "Amit Kumar",
+        "Bhushan Chirmade",
+        "Bhavin Kotak"
+      ],
+      "didNotBat": [
+        "Nilesh Pawar",
+        "Jagadish Damodaran",
+        "Pankaj Gaur",
+        "Rahul Patel"
+      ],
+      "allPlayers": [
+        "Mit Pujara",
+        "Vijay Seth",
+        "Vinod Kurup",
+        "Amit Kumar",
+        "Bhushan Chirmade",
+        "Bhavin Kotak",
+        "Nilesh Pawar",
+        "Jagadish Damodaran",
+        "Pankaj Gaur",
+        "Rahul Patel"
+      ],
+      "didNotBatIds": [
+        1250,
+        1000,
+        1302
+      ]
+    },
+    {
+      "matchId": 3759,
+      "date": "2025-09-13",
+      "team1Name": "Scoring Willows",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Stallions CG1",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Hrishikesh Gokhale",
+        "Sayantan Bandyopadhyay",
+        "Bhavin Kotak"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Vineet Vig",
+        "Rahul Patel",
+        "Pankaj Gaur"
+      ],
+      "allPlayers": [
+        "Bhavesh Vyas",
+        "Amit Kumar",
+        "Hrishikesh Gokhale",
+        "Sayantan Bandyopadhyay",
+        "Bhavin Kotak",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Vineet Vig",
+        "Rahul Patel",
+        "Pankaj Gaur"
+      ],
+      "didNotBatIds": [
+        1129,
+        1209,
+        1302,
+        2481
+      ]
+    },
+    {
+      "matchId": 3810,
+      "date": "2025-09-20",
+      "team1Name": "Desi Cowboyz",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "Russell Creek G5 S or T",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Nilesh Pawar",
+        "Mit Pujara",
+        "Hrishikesh Gokhale",
+        "Hitesh Behra"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Rahul Patel",
+        "Vijay Seth"
+      ],
+      "allPlayers": [
+        "Nilesh Pawar",
+        "Mit Pujara",
+        "Hrishikesh Gokhale",
+        "Hitesh Behra",
+        "Bhavesh Dave",
+        "Prabir Kumar Sabat",
+        "Rahul Patel",
+        "Vijay Seth"
+      ],
+      "didNotBatIds": [
+        1129,
+        1393,
+        4056,
+        3109,
+        4940
+      ]
+    },
+    {
+      "matchId": 3868,
+      "date": "2025-09-27",
+      "team1Name": "VR Warriors",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "DFW Cricket Ground New",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Bhavesh Vyas",
+        "Amit Suryawanshi",
+        "Jai Kishan Rao",
+        "Rohit Gupta",
+        "Bhavesh Dave"
+      ],
+      "didNotBat": [
+        "Nilesh Pawar",
+        "Bhushan Chirmade",
+        "Nanjangud Sreekanta Prasad",
+        "Vineet Vig"
+      ],
+      "allPlayers": [
+        "Amit Kumar",
+        "Bhavesh Vyas",
+        "Amit Suryawanshi",
+        "Jai Kishan Rao",
+        "Rohit Gupta",
+        "Bhavesh Dave",
+        "Nilesh Pawar",
+        "Bhushan Chirmade",
+        "Nanjangud Sreekanta Prasad",
+        "Vineet Vig"
+      ],
+      "didNotBatIds": [
+        1250,
+        1209,
+        1634,
+        2366,
+        4056
+      ]
+    },
+    {
+      "matchId": 3994,
+      "date": "2025-10-05",
+      "team1Name": "Risers",
+      "team2Name": "Dallas Spartans",
+      "tournamentName": "DCL Fall Tournament 2025",
+      "venue": "DFW Cricket Ground New",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Bhavesh Vyas",
+        "Hrishikesh Gokhale",
+        "Bhavin Kotak",
+        "Rohit Gupta",
+        "Bhavesh Dave",
+        "Rahul Patel",
+        "Jai Kishan Rao",
+        "Nilesh Pawar",
+        "Vineet Vig",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBat": [],
+      "allPlayers": [
+        "Amit Kumar",
+        "Bhavesh Vyas",
+        "Hrishikesh Gokhale",
+        "Bhavin Kotak",
+        "Rohit Gupta",
+        "Bhavesh Dave",
+        "Rahul Patel",
+        "Jai Kishan Rao",
+        "Nilesh Pawar",
+        "Vineet Vig",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 4042,
+      "date": "2025-11-01",
+      "team1Name": "Tekleaders CC",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Denton Cricket Ground 2",
+      "isMatchEnded": true,
+      "status": "rained_out",
+      "batters": [],
+      "didNotBat": [],
+      "allPlayers": []
+    },
+    {
+      "matchId": 4113,
+      "date": "2025-11-09",
+      "team1Name": "Irving Raiders",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Nanjangud Sreekanta Prasad",
+        "Vijay Seth",
+        "Bhavin Kotak",
+        "Hrishikesh Gokhale",
+        "Rahul Patel",
+        "Mit Pujara",
+        "Nilesh Pawar",
+        "Amit Suryawanshi",
+        "Vineet Vig",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBat": [],
+      "allPlayers": [
+        "Amit Kumar",
+        "Nanjangud Sreekanta Prasad",
+        "Vijay Seth",
+        "Bhavin Kotak",
+        "Hrishikesh Gokhale",
+        "Rahul Patel",
+        "Mit Pujara",
+        "Nilesh Pawar",
+        "Amit Suryawanshi",
+        "Vineet Vig",
+        "Prabir Kumar Sabat"
+      ],
+      "didNotBatIds": []
+    },
+    {
+      "matchId": 4134,
+      "date": "2025-11-15",
+      "team1Name": "Renegades",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rohit Gupta",
+        "Vineet Vig"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Nilesh Pawar"
+      ],
+      "allPlayers": [
+        "Amit Kumar",
+        "Rahul Patel",
+        "Vijay Seth",
+        "Bhavin Kotak",
+        "Vinod Kurup",
+        "Rohit Gupta",
+        "Vineet Vig",
+        "Bhavesh Dave",
+        "Nilesh Pawar"
+      ],
+      "didNotBatIds": [
+        1129,
+        1250,
+        1148,
+        3108
+      ]
+    },
+    {
+      "matchId": 4191,
+      "date": "2025-11-22",
+      "team1Name": "Slayers",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Denton Cricket Ground 1",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Vijay Seth"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Rahul Patel",
+        "Jai Kishan Rao",
+        "Bhavin Kotak"
+      ],
+      "allPlayers": [
+        "Amit Suryawanshi",
+        "Bhavesh Vyas",
+        "Vijay Seth",
+        "Bhavesh Dave",
+        "Rahul Patel",
+        "Jai Kishan Rao",
+        "Bhavin Kotak"
+      ],
+      "didNotBatIds": [
+        1129,
+        1202,
+        1198,
+        1199,
+        4056,
+        3108,
+        4940,
+        5194
+      ]
+    },
+    {
+      "matchId": 4229,
+      "date": "2025-12-06",
+      "team1Name": "Risers",
+      "team2Name": "NORTEK TRIUMPHS XI",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Denton Cricket Ground 2",
+      "isMatchEnded": true,
+      "status": "rained_out",
+      "batters": [],
+      "didNotBat": [],
+      "allPlayers": []
+    },
+    {
+      "matchId": 4262,
+      "date": "2025-12-13",
+      "team1Name": "Risers",
+      "team2Name": "India Blues",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Denton Cricket Ground 2",
+      "isMatchEnded": true,
+      "status": "played",
+      "batters": [
+        "Amit Kumar",
+        "Bhavin Kotak"
+      ],
+      "didNotBat": [
+        "Bhavesh Dave",
+        "Nilesh Pawar",
+        "Bhushan Chirmade",
+        "Vineet Vig",
+        "Vijay Seth",
+        "Vinod Kurup"
+      ],
+      "allPlayers": [
+        "Amit Kumar",
+        "Bhavin Kotak",
+        "Bhavesh Dave",
+        "Nilesh Pawar",
+        "Bhushan Chirmade",
+        "Vineet Vig",
+        "Vijay Seth",
+        "Vinod Kurup"
+      ],
+      "didNotBatIds": [
+        1129,
+        1250,
+        1148,
+        1209,
+        2366,
+        3936,
+        3108
+      ]
+    },
+    {
+      "matchId": 4365,
+      "date": "2026-01-24",
+      "team1Name": "Indian Snipers",
+      "team2Name": "Risers",
+      "tournamentName": "DCL Spring Tournament 2026",
+      "venue": "Allen Cricket Ground",
+      "isMatchEnded": false,
+      "status": "no_data",
+      "batters": [],
+      "didNotBat": [],
+      "allPlayers": []
+    }
+  ],
+  "participationGrid": {
+    "Amit Kumar": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "Batted"
+      }
+    },
+    "Amit Suryawanshi": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Bhavesh Dave": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Bhavesh Vyas": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Bhavin Kotak": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "Batted"
+      }
+    },
+    "Bhushan Chirmade": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Hitesh Behra": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Hrishikesh Gokhale": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Jagadish Damodaran": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Jai Kishan Rao": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Karthikeyan Sekar": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Mit Pujara": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Nanjangud Sreekanta Prasad": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Nilesh Pawar": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Pankaj Gaur": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Prabir Kumar Sabat": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Praveen Gaikwad": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Rahul Patel": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Rohit Gupta": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Sayantan Bandyopadhyay": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    },
+    "Vijay Seth": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Vineet Vig": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "X",
+        "batted": "DNB"
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Vinod Kurup": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "",
+        "batted": ""
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "X",
+        "batted": "DNB"
+      }
+    },
+    "Viraj Hawaldar": {
+      "2812": {
+        "date": "2025-05-04",
+        "participated": "",
+        "batted": ""
+      },
+      "2978": {
+        "date": "2025-05-31",
+        "participated": "",
+        "batted": ""
+      },
+      "3051": {
+        "date": "2025-06-07",
+        "participated": "X",
+        "batted": "Batted"
+      },
+      "3139": {
+        "date": "2025-06-21",
+        "participated": "",
+        "batted": ""
+      },
+      "3194": {
+        "date": "2025-06-28",
+        "participated": "",
+        "batted": ""
+      },
+      "3250": {
+        "date": "2025-07-12",
+        "participated": "",
+        "batted": ""
+      },
+      "3339": {
+        "date": "2025-07-19",
+        "participated": "",
+        "batted": ""
+      },
+      "3438": {
+        "date": "2025-07-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3524": {
+        "date": "2025-08-03",
+        "participated": "",
+        "batted": ""
+      },
+      "3551": {
+        "date": "2025-08-09",
+        "participated": "",
+        "batted": ""
+      },
+      "3607": {
+        "date": "2025-08-16",
+        "participated": "",
+        "batted": ""
+      },
+      "3652": {
+        "date": "2025-08-23",
+        "participated": "",
+        "batted": ""
+      },
+      "3759": {
+        "date": "2025-09-13",
+        "participated": "",
+        "batted": ""
+      },
+      "3810": {
+        "date": "2025-09-20",
+        "participated": "",
+        "batted": ""
+      },
+      "3868": {
+        "date": "2025-09-27",
+        "participated": "",
+        "batted": ""
+      },
+      "3994": {
+        "date": "2025-10-05",
+        "participated": "",
+        "batted": ""
+      },
+      "4113": {
+        "date": "2025-11-09",
+        "participated": "",
+        "batted": ""
+      },
+      "4134": {
+        "date": "2025-11-15",
+        "participated": "",
+        "batted": ""
+      },
+      "4191": {
+        "date": "2025-11-22",
+        "participated": "",
+        "batted": ""
+      },
+      "4262": {
+        "date": "2025-12-13",
+        "participated": "",
+        "batted": ""
+      }
+    }
+  }
+}

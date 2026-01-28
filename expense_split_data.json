@@ -1,0 +1,967 @@
+{
+  "byTournament": {
+    "DCL Summer Tournament 2025": {
+      "expenses": [
+        {
+          "description": "Summer Registration 2025",
+          "paidBy": "Bhavin Kotak",
+          "amount": 450,
+          "date": "2025-03-25",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Missed Umpiring",
+          "paidBy": "Bhavin Kotak",
+          "amount": 100,
+          "date": "2025-07-15",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Missed Umpiring",
+          "paidBy": "Bhavin Kotak",
+          "amount": 150,
+          "date": "2025-07-15",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "9 Umpiring - Summer 2025",
+          "paidBy": "Sayantan Bandyopadhyay",
+          "amount": 612,
+          "date": "2025-07-27",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Vineet Vig",
+          "amount": 8,
+          "date": "2025-05-04",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-05-30",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-06-07",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-06-21",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-06-28",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-07-12",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Rohit Gupta",
+          "amount": 8,
+          "date": "2025-07-19",
+          "tournament": "DCL Summer Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavin Kotak",
+          "amount": 8,
+          "date": "2025-07-25",
+          "tournament": "DCL Summer Tournament 2025"
+        }
+      ],
+      "totalAmount": 1376,
+      "eligiblePlayers": [
+        "Amit Kumar",
+        "Amit Suryawanshi",
+        "Bhavesh Dave",
+        "Bhavesh Vyas",
+        "Bhavin Kotak",
+        "Bhushan Chirmade",
+        "Hitesh Behra",
+        "Jai Kishan Rao",
+        "Nanjangud Sreekanta Prasad",
+        "Nilesh Pawar",
+        "Pankaj Gaur",
+        "Prabir Kumar Sabat",
+        "Praveen Gaikwad",
+        "Rahul Patel",
+        "Rohit Gupta",
+        "Sayantan Bandyopadhyay",
+        "Vijay Seth",
+        "Vineet Vig",
+        "Vinod Kurup"
+      ],
+      "perPlayerShare": 72.42105263157895
+    },
+    "DCL Fall Tournament 2025": {
+      "expenses": [
+        {
+          "description": "Fall Registration 2025",
+          "paidBy": "Bhavin Kotak",
+          "amount": 450,
+          "date": "2025-07-02",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "8 Umpiring - Fall 2025",
+          "paidBy": "Sayantan Bandyopadhyay",
+          "amount": 544,
+          "date": "2025-10-05",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Bhavesh Dave",
+          "amount": 8,
+          "date": "2025-08-03",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Rohit Gupta",
+          "amount": 8,
+          "date": "2025-08-09",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Pankaj Gaur",
+          "amount": 8,
+          "date": "2025-08-16",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Amit Kumar",
+          "amount": 8,
+          "date": "2025-08-23",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Vineet Vig",
+          "amount": 8,
+          "date": "2025-09-13",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Prabir Kumar Sabat",
+          "amount": 8,
+          "date": "2025-09-20",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Amit Suryawanshi",
+          "amount": 8,
+          "date": "2025-09-27",
+          "tournament": "DCL Fall Tournament 2025"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Nilesh Pawar",
+          "amount": 8,
+          "date": "2025-10-05",
+          "tournament": "DCL Fall Tournament 2025"
+        }
+      ],
+      "totalAmount": 1058,
+      "eligiblePlayers": [
+        "Amit Kumar",
+        "Amit Suryawanshi",
+        "Bhavesh Dave",
+        "Bhavesh Vyas",
+        "Bhavin Kotak",
+        "Bhushan Chirmade",
+        "Hitesh Behra",
+        "Hrishikesh Gokhale",
+        "Jai Kishan Rao",
+        "Mit Pujara",
+        "Nanjangud Sreekanta Prasad",
+        "Nilesh Pawar",
+        "Pankaj Gaur",
+        "Prabir Kumar Sabat",
+        "Praveen Gaikwad",
+        "Rahul Patel",
+        "Rohit Gupta",
+        "Sayantan Bandyopadhyay",
+        "Vijay Seth",
+        "Vineet Vig",
+        "Vinod Kurup"
+      ],
+      "perPlayerShare": 50.38095238095238
+    },
+    "DCL Spring Tournament 2026": {
+      "expenses": [
+        {
+          "description": "Spring Registration 2026",
+          "paidBy": "Bhavin Kotak",
+          "amount": 450,
+          "date": "2025-10-05",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Umpire Booking",
+          "paidBy": "Bhavin Kotak",
+          "amount": 68,
+          "date": "2026-01-07",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Umpire Booking",
+          "paidBy": "Bhavin Kotak",
+          "amount": 68,
+          "date": "2026-01-13",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "5 Umpiring - Spring 2026",
+          "paidBy": "Sayantan Bandyopadhyay",
+          "amount": 340,
+          "date": "2026-01-27",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Hitesh Behra",
+          "amount": 8,
+          "date": "2025-11-01",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Hrishikesh Gokhale",
+          "amount": 8,
+          "date": "2025-11-09",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Vijay Seth",
+          "amount": 8,
+          "date": "2025-11-15",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Mit Pujara",
+          "amount": 8,
+          "date": "2025-11-22",
+          "tournament": "DCL Spring Tournament 2026"
+        },
+        {
+          "description": "Banana, Water",
+          "paidBy": "Vinod Kurup",
+          "amount": 8,
+          "date": "2025-12-13",
+          "tournament": "DCL Spring Tournament 2026"
+        }
+      ],
+      "totalAmount": 966,
+      "eligiblePlayers": [
+        "Amit Kumar",
+        "Amit Suryawanshi",
+        "Bhavesh Dave",
+        "Bhavesh Vyas",
+        "Bhavin Kotak",
+        "Bhushan Chirmade",
+        "Hrishikesh Gokhale",
+        "Jai Kishan Rao",
+        "Mit Pujara",
+        "Nanjangud Sreekanta Prasad",
+        "Nilesh Pawar",
+        "Pankaj Gaur",
+        "Prabir Kumar Sabat",
+        "Praveen Gaikwad",
+        "Rahul Patel",
+        "Rohit Gupta",
+        "Sayantan Bandyopadhyay",
+        "Vijay Seth",
+        "Vineet Vig",
+        "Vinod Kurup"
+      ],
+      "perPlayerShare": 48.3
+    }
+  },
+  "uniformExpenses": {
+    "paidBy": "Bhavesh Dave",
+    "totalAmount": 981,
+    "details": [
+      {
+        "player": "Bhavesh Dave",
+        "amount": 54
+      },
+      {
+        "player": "Amit Suryawanshi",
+        "amount": 49
+      },
+      {
+        "player": "Ashish Damle",
+        "amount": 54
+      },
+      {
+        "player": "Bhavin Kotak",
+        "amount": 54
+      },
+      {
+        "player": "Sayantan Bandyopadhyay",
+        "amount": 49
+      },
+      {
+        "player": "Amit Kumar",
+        "amount": 54
+      },
+      {
+        "player": "Vinod Kurup",
+        "amount": 49
+      },
+      {
+        "player": "Nilesh Pawar",
+        "amount": 30
+      },
+      {
+        "player": "Prabir Kumar Sabat",
+        "amount": 49
+      },
+      {
+        "player": "Praveen Gaikwad",
+        "amount": 54
+      },
+      {
+        "player": "Vineet Vig",
+        "amount": 25
+      },
+      {
+        "player": "Rahul Patel",
+        "amount": 25
+      },
+      {
+        "player": "Mit Pujara",
+        "amount": 30
+      },
+      {
+        "player": "Pankaj Gaur",
+        "amount": 25
+      },
+      {
+        "player": "Rohit Gupta",
+        "amount": 30
+      },
+      {
+        "player": "Nanjangud Sreekanta Prasad",
+        "amount": 54
+      },
+      {
+        "player": "Bhavesh Vyas",
+        "amount": 25
+      },
+      {
+        "player": "Bhushan Chirmade",
+        "amount": 49
+      },
+      {
+        "player": "Vijay Seth",
+        "amount": 49
+      },
+      {
+        "player": "Hrishikesh Gokhale",
+        "amount": 25
+      },
+      {
+        "player": "Jai Kishan Rao",
+        "amount": 49
+      },
+      {
+        "player": "Akhil Sachdeva",
+        "amount": 25
+      },
+      {
+        "player": "Hitesh Behra",
+        "amount": 74
+      }
+    ]
+  },
+  "playerSummary": {
+    "Bhavesh Dave": {
+      "totalOwes": 225.10200501253132,
+      "totalPaid": 989,
+      "uniformOwes": 54,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": 763.8979949874687
+    },
+    "Amit Suryawanshi": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -212.10200501253132
+    },
+    "Ashish Damle": {
+      "totalOwes": 54,
+      "totalPaid": 0,
+      "uniformOwes": 54,
+      "tournamentOwes": 0,
+      "byTournament": {},
+      "netBalance": -54
+    },
+    "Bhavin Kotak": {
+      "totalOwes": 225.10200501253132,
+      "totalPaid": 1784,
+      "uniformOwes": 54,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 748
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 450
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 586
+        }
+      },
+      "netBalance": 1558.8979949874688
+    },
+    "Sayantan Bandyopadhyay": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 1496,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 612
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 544
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 340
+        }
+      },
+      "netBalance": 1275.8979949874688
+    },
+    "Amit Kumar": {
+      "totalOwes": 225.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 54,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -217.10200501253132
+    },
+    "Vinod Kurup": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 8
+        }
+      },
+      "netBalance": -212.10200501253132
+    },
+    "Nilesh Pawar": {
+      "totalOwes": 201.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 30,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -193.10200501253132
+    },
+    "Prabir Kumar Sabat": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -212.10200501253132
+    },
+    "Praveen Gaikwad": {
+      "totalOwes": 225.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 54,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -225.10200501253132
+    },
+    "Vineet Vig": {
+      "totalOwes": 196.10200501253132,
+      "totalPaid": 16,
+      "uniformOwes": 25,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 8
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -180.10200501253132
+    },
+    "Rahul Patel": {
+      "totalOwes": 196.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 25,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -196.10200501253132
+    },
+    "Mit Pujara": {
+      "totalOwes": 128.68095238095236,
+      "totalPaid": 8,
+      "uniformOwes": 30,
+      "tournamentOwes": 98.68095238095238,
+      "byTournament": {
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 8
+        }
+      },
+      "netBalance": -120.68095238095236
+    },
+    "Pankaj Gaur": {
+      "totalOwes": 196.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 25,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -188.10200501253132
+    },
+    "Rohit Gupta": {
+      "totalOwes": 201.10200501253132,
+      "totalPaid": 16,
+      "uniformOwes": 30,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 8
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 8
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -185.10200501253132
+    },
+    "Nanjangud Sreekanta Prasad": {
+      "totalOwes": 225.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 54,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -225.10200501253132
+    },
+    "Bhavesh Vyas": {
+      "totalOwes": 196.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 25,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -196.10200501253132
+    },
+    "Bhushan Chirmade": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -220.10200501253132
+    },
+    "Vijay Seth": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 8,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 8
+        }
+      },
+      "netBalance": -212.10200501253132
+    },
+    "Hrishikesh Gokhale": {
+      "totalOwes": 123.68095238095238,
+      "totalPaid": 8,
+      "uniformOwes": 25,
+      "tournamentOwes": 98.68095238095238,
+      "byTournament": {
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 8
+        }
+      },
+      "netBalance": -115.68095238095238
+    },
+    "Jai Kishan Rao": {
+      "totalOwes": 220.10200501253132,
+      "totalPaid": 0,
+      "uniformOwes": 49,
+      "tournamentOwes": 171.10200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 48.3,
+          "paid": 0
+        }
+      },
+      "netBalance": -220.10200501253132
+    },
+    "Akhil Sachdeva": {
+      "totalOwes": 25,
+      "totalPaid": 0,
+      "uniformOwes": 25,
+      "tournamentOwes": 0,
+      "byTournament": {},
+      "netBalance": -25
+    },
+    "Hitesh Behra": {
+      "totalOwes": 196.8020050125313,
+      "totalPaid": 8,
+      "uniformOwes": 74,
+      "tournamentOwes": 122.80200501253132,
+      "byTournament": {
+        "DCL Summer Tournament 2025": {
+          "owes": 72.42105263157895,
+          "paid": 0
+        },
+        "DCL Fall Tournament 2025": {
+          "owes": 50.38095238095238,
+          "paid": 0
+        },
+        "DCL Spring Tournament 2026": {
+          "owes": 0,
+          "paid": 8
+        }
+      },
+      "netBalance": -188.8020050125313
+    }
+  },
+  "totalExpenses": 4381,
+  "paymentPlan": [
+    {
+      "from": "Praveen Gaikwad",
+      "to": "Bhavin Kotak",
+      "amount": 225.1
+    },
+    {
+      "from": "Nanjangud Sreekanta Prasad",
+      "to": "Bhavin Kotak",
+      "amount": 225.1
+    },
+    {
+      "from": "Bhushan Chirmade",
+      "to": "Bhavin Kotak",
+      "amount": 220.1
+    },
+    {
+      "from": "Jai Kishan Rao",
+      "to": "Bhavin Kotak",
+      "amount": 220.1
+    },
+    {
+      "from": "Amit Kumar",
+      "to": "Bhavin Kotak",
+      "amount": 217.1
+    },
+    {
+      "from": "Amit Suryawanshi",
+      "to": "Bhavin Kotak",
+      "amount": 212.1
+    },
+    {
+      "from": "Vinod Kurup",
+      "to": "Bhavin Kotak",
+      "amount": 212.1
+    },
+    {
+      "from": "Prabir Kumar Sabat",
+      "to": "Bhavin Kotak",
+      "amount": 27.18
+    },
+    {
+      "from": "Prabir Kumar Sabat",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 184.92
+    },
+    {
+      "from": "Vijay Seth",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 212.1
+    },
+    {
+      "from": "Rahul Patel",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 196.1
+    },
+    {
+      "from": "Bhavesh Vyas",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 196.1
+    },
+    {
+      "from": "Nilesh Pawar",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 193.1
+    },
+    {
+      "from": "Hitesh Behra",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 188.8
+    },
+    {
+      "from": "Pankaj Gaur",
+      "to": "Sayantan Bandyopadhyay",
+      "amount": 104.77
+    },
+    {
+      "from": "Pankaj Gaur",
+      "to": "Bhavesh Dave",
+      "amount": 83.33
+    },
+    {
+      "from": "Rohit Gupta",
+      "to": "Bhavesh Dave",
+      "amount": 185.1
+    },
+    {
+      "from": "Vineet Vig",
+      "to": "Bhavesh Dave",
+      "amount": 180.1
+    },
+    {
+      "from": "Mit Pujara",
+      "to": "Bhavesh Dave",
+      "amount": 120.68
+    },
+    {
+      "from": "Hrishikesh Gokhale",
+      "to": "Bhavesh Dave",
+      "amount": 115.68
+    },
+    {
+      "from": "Ashish Damle",
+      "to": "Bhavesh Dave",
+      "amount": 54
+    },
+    {
+      "from": "Akhil Sachdeva",
+      "to": "Bhavesh Dave",
+      "amount": 25
+    }
+  ]
+}
